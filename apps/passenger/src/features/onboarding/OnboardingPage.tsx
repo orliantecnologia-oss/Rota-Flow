@@ -69,8 +69,14 @@ export function OnboardingPage() {
 
           {/* Illustration */}
           <div className="px-4 mt-2">
-            <div className="rounded-[24px] overflow-hidden shadow-soft bg-surface-bg aspect-[4/3]">
-              <SmartImage basePath={current.image} alt={current.alt} className="w-full h-full object-cover" />
+            <div className="rounded-[24px] overflow-hidden shadow-soft bg-white aspect-[4/3]">
+              <SmartImage
+                basePath={current.image}
+                alt={current.alt}
+                className={`w-full h-full ${
+                  current.image.includes('seats') ? 'object-contain p-2' : 'object-cover'
+                }`}
+              />
             </div>
           </div>
 
