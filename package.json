@@ -1,0 +1,23 @@
+{
+  "name": "rotaflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RotaFlow — Protótipo do App do Passageiro (PWA) com base multi-tenant preparada para Painel Administrativo futuro",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@rotaflow/passenger run dev",
+    "build": "npm --workspace=@rotaflow/shared run build && npm --workspace=@rotaflow/passenger run build",
+    "typecheck": "npm --workspace=@rotaflow/shared run typecheck && npm --workspace=@rotaflow/passenger run typecheck",
+    "lint": "npm --workspace=@rotaflow/passenger run lint",
+    "test": "npm --workspace=@rotaflow/shared run test && npm --workspace=@rotaflow/passenger run test",
+    "test:e2e": "npm --workspace=@rotaflow/passenger run test:e2e",
+    "seed:trip": "node scripts/seed-trip.mjs",
+    "images:banana": "node scripts/generate-banana-images.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

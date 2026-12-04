@@ -1,0 +1,19 @@
+{
+  "name": "RotaFlow — Passagens Rodoviárias",
+  "short_name": "RotaFlow",
+  "description": "Encontre viagens, escolha sua poltrona, pague com Pix e embarque com seu bilhete digital.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10243A",
+  "theme_color": "#10243A",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/assets/banana/banana-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

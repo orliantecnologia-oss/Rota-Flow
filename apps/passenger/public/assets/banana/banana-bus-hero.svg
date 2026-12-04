@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1E32"/>
+      <stop offset="55%" stop-color="#173D59"/>
+      <stop offset="100%" stop-color="#296086"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="310" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2636"/>
+      <stop offset="100%" stop-color="#0B131E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" fill="url(#sky)"/>
+  <circle cx="670" cy="110" r="68" fill="#F28C38" opacity="0.22"/>
+  <circle cx="670" cy="110" r="42" fill="#F28C38" opacity="0.45"/>
+  <path d="M0 290 Q180 210 340 265 T660 220 L800 245 L800 340 L0 340 Z" fill="#10243A" opacity="0.65"/>
+  <path d="M666 150 V182 M650 162 H682" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M0 325 L800 285 L800 460 L0 460 Z" fill="url(#road)"/>
+  <path d="M0 398 L800 345" stroke="#F28C38" stroke-width="5" stroke-dasharray="28 22" opacity="0.8"/>
+  <!-- Bus Body -->
+  <g transform="translate(150, 145)">
+    <rect x="20" y="32" width="440" height="148" rx="28" fill="#10243A" stroke="#2D5578" stroke-width="3"/>
+    <path d="M360 32 H442 C464 32 478 48 484 74 L496 142 C498 164 482 180 458 180 H360 V32 Z" fill="#173D59"/>
+    <path d="M372 48 H442 C456 48 466 60 470 78 L478 118 H372 V48 Z" fill="#9BD0F5" opacity="0.85"/>
+    <rect x="44" y="54" width="302" height="58" rx="12" fill="#9BD0F5" opacity="0.82"/>
+    <line x1="118" y1="54" x2="118" y2="112" stroke="#10243A" stroke-width="4"/>
+    <line x1="194" y1="54" x2="194" y2="112" stroke="#10243A" stroke-width="4"/>
+    <line x1="270" y1="54" x2="270" y2="112" stroke="#10243A" stroke-width="4"/>
+    <path d="M20 132 H345 L395 162 H20 V132 Z" fill="#F28C38"/>
+    <rect x="462" y="138" width="26" height="14" rx="7" fill="#FFE0A3"/>
+    <circle cx="118" cy="182" r="28" fill="#0B131E" stroke="#738092" stroke-width="5"/>
+    <circle cx="118" cy="182" r="12" fill="#CBD5E1"/>
+    <circle cx="388" cy="182" r="28" fill="#0B131E" stroke="#738092" stroke-width="5"/>
+    <circle cx="388" cy="182" r="12" fill="#CBD5E1"/>
+  </g>
+</svg>
