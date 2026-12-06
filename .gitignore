@@ -1,10 +1,38 @@
-node_modules/
-dist/
+# Compilados e artefatos de build
+APKS_COMPILADOS/
+**/build/
+**/debug-symbols/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins-dependencies
+**/.widget_preview/
+**/coverage/
+
+# Android local / Gradle / Caches
+**/android/.gradle/
+**/android/.kotlin/
+**/android/.cxx/
+**/android/captures/
+**/android/local.properties
+
+# Assinatura e segredos locais (NUNCA versionar)
+**/*.jks
+**/*.keystore
+**/key.properties
 .env
 .env.local
 .env.*.local
-*.log
+
+# IDEs e SO
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
 .DS_Store
 Thumbs.db
-coverage/
-.vite/
+*.log
+
+# Vercel e SDK temporário
+.vercel/
+.flutter-sdk/

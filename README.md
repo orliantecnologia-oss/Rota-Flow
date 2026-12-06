@@ -1,32 +1,57 @@
-# RotaFlow — Protótipo do App do Passageiro
+# RotaFlow — App do Passageiro (Flutter Web & Android)
 
-Plataforma moderna de compra de passagens rodoviárias (vans executivas, micro-ônibus e ônibus), construída em arquitetura **multi-tenant**, **mobile-first (PWA)** e com base transacional preparada para o futuro Painel Administrativo (`apps/admin`).
+Aplicativo completo de busca de viagens rodoviárias, mapa interativo de poltronas e emissão/embarque de bilhetes digitais via Pix, construído em **Flutter 3.x** (Feature-First Clean Architecture), preparado para **Android Release** e **deploy contínuo na Vercel (Flutter Web)**.
 
-## Estrutura do Monorepo
+---
+
+## Estrutura do Repositório
 
 ```text
-RotaFlow/
-├─ docs/                 # SPEC.md, DECISIONS.md, OPEN_QUESTIONS.md, API.md, OPERATIONS.md
-├─ supabase/             # Migrations SQL (RLS + RBAC + RPCs), Edge Functions e Seed Demo
-├─ packages/shared/      # Schemas Zod, tipos TypeScript, dinheiro em centavos, datas SP, CPF
-├─ apps/passenger/       # PWA do Passageiro (React + TypeScript + Vite + Tailwind CSS)
-├─ apps/admin/           # Reservado para o Painel Administrativo futuro
-└─ scripts/              # Utilitários CLI (seed:trip, generate-banana-images)
+Rota-Flow/
+├── 01_APLICATIVO_CLIENTE/      # App Flutter Web & Android (br.com.rotaflow.rotaflow_app)
+├── 03_PAINEL_ADMIN_BACKEND/    # Migrations SQL Supabase, Edge Function Pix e ADMIN_ROADMAP.md
+├── 04_DOCUMENTACAO/            # DESIGN.md, arquitetura do sistema e guia de motion
+├── scripts/                    # Automação Vercel (vercel_install.sh / vercel_build.sh) e release Android
+├── vercel.json                 # Configuração pronta de build, SPA routing e headers para Vercel
+└── README.md
 ```
 
-## Como Rodar Localmente
+---
+
+## Deploy na Vercel (Web)
+
+O repositório já possui [vercel.json](./vercel.json), [scripts/vercel_install.sh](./scripts/vercel_install.sh) e [scripts/vercel_build.sh](./scripts/vercel_build.sh) configurados para instalar automaticamente o SDK estável do Flutter no container Linux da Vercel, gerar traduções (`gen-l10n`) e publicar `01_APLICATIVO_CLIENTE/build/web`.
+
+1. No painel da **Vercel**, importe o repositório `orliantecnologia-oss/Rota-Flow` mantendo o diretório raiz (`.`).
+2. As configurações do `vercel.json` serão detectadas automaticamente:
+   - **Framework Preset:** `Other` (`null`)
+   - **Install Command:** `bash scripts/vercel_install.sh`
+   - **Build Command:** `bash scripts/vercel_build.sh`
+   - **Output Directory:** `01_APLICATIVO_CLIENTE/build/web`
+3. *(Opcional)* Variáveis de ambiente em **Project Settings → Environment Variables** (sem defini-las, o app opera em modo demonstração local completo):
+   - `APP_ENV` (`production`)
+   - `SUPABASE_URL` (URL pública do projeto Supabase)
+   - `SUPABASE_ANON_KEY` (Chave anônima pública do Supabase)
+   - `TENANT_SLUG` (`rotaflow-express`)
+
+---
+
+## Execução e Build Local (Flutter Web & Android)
 
 ```bash
-npm install
-npm run dev
+cd 01_APLICATIVO_CLIENTE
+
+# Verificação estática e suíte de testes
+flutter analyze
+flutter test
+
+# Rodar localmente na Web
+flutter run -d chrome --dart-define-from-file=.env.development.json
+
+# Build Web Release local
+flutter build web --release --dart-define-from-file=.env.production.json
 ```
 
-O app iniciará em `http://localhost:5173` com o **Modo Demonstração (`is_demo = true`)** habilitado por padrão para portfólio e validação imediata de todo o fluxo (Splash → Onboarding → Login/Cadastro → Busca → Resultados → Detalhes → Mapa de Poltronas → Passageiros → Resumo/Cupom → Pix → Confirmação → Passagem Digital QR → Minhas Viagens → Cancelamento → Perfil → Ajuda).
+Para build Android Release local (APKs por ABI e AAB), utilize o script `scripts/build_release.ps1` (requer `android/key.properties` e `.jks` locais — protegidos pelo `.gitignore`).
 
-## Scripts Úteis
-
-- `npm run typecheck` — Verificação estrita TypeScript em todos os pacotes
-- `npm run test` — Testes unitários e de concorrência/idempotência (Vitest)
-- `npm run build` — Build de produção do shared + PWA
-- `npm run seed:trip` — CLI para gerar novas viagens de demonstração
-- `npm run images:banana` — Gera imagens via OpenRouter (requer `OPENROUTER_API_KEY`)
+Consulte detalhes de arquitetura e design em [04_DOCUMENTACAO/00-INDICE-GERAL.md](./04_DOCUMENTACAO/00-INDICE-GERAL.md).

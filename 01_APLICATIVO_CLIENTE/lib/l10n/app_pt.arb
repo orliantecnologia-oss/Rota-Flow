@@ -1,0 +1,313 @@
+{
+  "@@locale": "pt",
+  "appName": "RotaFlow",
+  "brandTagline": "Sua próxima viagem começa aqui.",
+  "loadingAppSemantics": "Carregando aplicativo RotaFlow",
+  "skipButton": "Pular",
+  "continueButton": "Continuar",
+  "startNowButton": "Começar agora",
+  "onboardingTitle1Start": "Sua viagem começa com ",
+  "onboardingTitle1Highlight": "um toque.",
+  "onboardingDesc1": "Encontre destinos, consulte horários e garanta sua passagem sem sair de casa.",
+  "onboardingTitle2Start": "Você escolhe ",
+  "onboardingTitle2Highlight": "onde viajar.",
+  "onboardingDesc2": "Selecione sua poltrona no mapa interativo e viaje com muito mais tranquilidade.",
+  "onboardingTitle3Start": "Sua passagem sempre ",
+  "onboardingTitle3Highlight": "com você.",
+  "onboardingDesc3": "Pague com Pix e tenha seu bilhete digital pronto para embarcar em segundos.",
+
+  "navHome": "Início",
+  "navTrips": "Viagens",
+  "navHelp": "Ajuda",
+  "navAccount": "Conta",
+
+  "drawerTitle": "Menu principal",
+  "drawerOpenMenuLabel": "Abrir menu lateral",
+  "drawerCloseMenuLabel": "Fechar menu lateral",
+  "drawerSearchTickets": "Buscar passagens",
+  "drawerMyTrips": "Minhas viagens",
+  "drawerHelpCenter": "Central de ajuda",
+  "drawerMyAccount": "Minha conta",
+  "drawerWhatsappSupport": "Atendimento WhatsApp",
+  "drawerSignOut": "Sair da conta",
+  "drawerSignInOrCreate": "Entrar ou criar conta",
+  "drawerFooterLabel": "RotaFlow • Mobilidade Rodoviária",
+  "visitorName": "Visitante",
+  "visitorSubtitle": "Entre para gerenciar suas viagens",
+
+  "notificationsTitle": "Notificações",
+  "notificationsEmpty": "Nenhum aviso pendente no momento.",
+  "notificationsButtonLabel": "Notificações de viagem",
+  "accountButtonLabel": "Acessar conta",
+
+  "greetingHello": "Olá, {name}!",
+  "@greetingHello": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeHeroTitleStart": "Vamos ",
+  "homeHeroTitleHighlight": "viajar?",
+  "homeHeroSubtitle": "O próximo destino está mais perto do que você imagina.",
+  "homeSearchHeader": "Para onde vamos hoje?",
+  "originLabel": "De onde você sai?",
+  "destinationLabel": "Para onde você vai?",
+  "swapCitiesLabel": "Inverter origem e destino",
+  "sameOriginDestError": "Origem e destino não podem ser iguais.",
+  "todayChip": "Hoje",
+  "tomorrowChip": "Amanhã",
+  "travelDateLabel": "Data da viagem",
+  "passengersLabel": "Passageiros",
+  "passengerSingular": "1 passageiro",
+  "passengerPlural": "{count} passageiros",
+  "@passengerPlural": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "searchTripsCta": "Buscar viagens",
+  "popularDestinationsTitle": "Destinos populares",
+  "nextTripTitle": "Sua próxima viagem",
+  "seeAllLabel": "Ver todas",
+  "seeTicketButton": "Ver passagem",
+  "noScheduledTripTitle": "Nenhuma viagem agendada",
+  "noScheduledTripSubtitle": "Use a busca acima para encontrar sua próxima rota em segundos.",
+  "seatLabelShort": "Poltrona {seat}",
+  "@seatLabelShort": {
+    "placeholders": {
+      "seat": { "type": "String" }
+    }
+  },
+  "statusConfirmed": "Confirmada",
+  "statusCancelled": "Cancelada",
+  "statusUsed": "Concluída",
+
+  "loginWelcomeLine1": "Bem-vindo",
+  "loginWelcomeLine2": "de volta!",
+  "loginSubtitle": "Acesse sua conta e continue sua viagem.",
+  "emailOrPhoneLabel": "E-mail ou telefone",
+  "passwordLabel": "Senha",
+  "forgotPasswordLabel": "Esqueci minha senha",
+  "forgotPasswordSent": "Link de recuperação enviado para o seu e-mail cadastrado.",
+  "signInButton": "Entrar",
+  "orContinueWith": "ou continue com",
+  "signInWithCodeButton": "Acessar com código de verificação",
+  "verificationCodeSent": "Código de verificação validado para {identifier}.",
+  "@verificationCodeSent": {
+    "placeholders": {
+      "identifier": { "type": "String" }
+    }
+  },
+  "noAccountPrompt": "Ainda não tem uma conta?",
+  "createAccountLink": "Criar conta",
+  "registerTitle": "Crie sua conta.",
+  "registerSubtitle": "Cadastre-se para reservar suas próximas viagens.",
+  "fullNameHint": "Nome completo",
+  "cpfHint": "CPF",
+  "emailHint": "E-mail",
+  "phoneHint": "Telefone com DDD",
+  "confirmPasswordHint": "Confirmar senha",
+  "termsAcceptancePrefix": "Li e aceito os ",
+  "termsOfUseLabel": "Termos de Uso",
+  "termsAcceptanceMiddle": " e a ",
+  "privacyPolicyLabel": "Política de Privacidade",
+  "createMyAccountButton": "Criar minha conta",
+  "alreadyHaveAccountPrompt": "Já possui cadastro?",
+  "goToLoginLink": "Fazer login",
+
+  "resultsTitle": "Viagens disponíveis",
+  "resultsFoundSubtitle": "Encontramos opções para sua viagem.",
+  "resultsEmptySubtitle": "Nenhuma viagem encontrada para os filtros selecionados.",
+  "sortEarliest": "Mais cedo",
+  "sortLowestPrice": "Menor preço",
+  "sortFastest": "Mais rápido",
+  "filterAllVehicles": "Todos veículos",
+  "filterVan": "Van",
+  "filterBus": "Ônibus",
+  "filterMicro": "Micro",
+  "bestOptionBadge": "Melhor opção",
+  "perPassengerLabel": "por passageiro",
+  "availableSeatsCount": "{count} assentos livres",
+  "@availableSeatsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "selectButton": "Selecionar",
+  "editSearchButton": "Editar",
+  "trustBarTitle": "Compra 100% segura",
+  "trustBarSubtitle": "Seus dados e pagamento protegidos com confirmação instantânea via Pix.",
+  "noTripsTitle": "Nenhuma viagem disponível",
+  "noTripsSubtitle": "Tente alterar a data ou limpar o filtro de veículo.",
+  "showAllVehiclesButton": "Mostrar todos os veículos",
+  "errorLoadingTrips": "Não foi possível carregar as viagens.",
+  "tryAgainButton": "Tentar novamente",
+
+  "tripDetailsTitle": "Detalhes da viagem",
+  "tripDetailsSubtitle": "Confira todas as informações antes de reservar.",
+  "shareTripLabel": "Compartilhar viagem",
+  "departureLabel": "Saída",
+  "estimatedArrivalLabel": "Chegada estimada",
+  "tripDurationLabel": "Duração da viagem",
+  "importantInfoTitle": "Informações importantes",
+  "cancellationInfoTitle": "Cancelamento",
+  "baggageInfoTitle": "Bagagem",
+  "boardingInfoTitle": "Embarque",
+  "startingFromLabel": "A partir de",
+  "chooseSeatsButton": "Escolher poltronas",
+  "tripNotFound": "Viagem não encontrada.",
+  "backToHomeButton": "Voltar ao início",
+
+  "seatMapTitle": "Escolha sua poltrona",
+  "seatMapSubtitle": "Selecione onde deseja viajar",
+  "seatAvailable": "Disponível",
+  "seatSelected": "Selecionada",
+  "seatTaken": "Ocupada",
+  "seatBlocked": "Bloqueada",
+  "seatAccessible": "Acessível",
+  "driverCabinLabel": "MOTORISTA",
+  "frontLabel": "Frente",
+  "seatHoldNotice": "As poltronas selecionadas ficam reservadas por 10 minutos durante a compra.",
+  "seatSingular": "1 poltrona",
+  "seatPlural": "{count} poltronas",
+  "@seatPlural": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "stepperSeats": "Poltronas",
+  "stepperPassengers": "Passageiros",
+  "stepperSummary": "Resumo",
+  "stepperPayment": "Pix",
+
+  "passengersTitle": "Quem vai viajar?",
+  "passengersSubtitle": "Preencha os dados de cada passageiro",
+  "sameAsBuyerLabel": "Os dados do comprador são os mesmos do 1º passageiro.",
+  "passengerCardTitle": "Passageiro {index}",
+  "@passengerCardTitle": {
+    "placeholders": {
+      "index": { "type": "int" }
+    }
+  },
+  "passengerNamePlaceholder": "Nome igual ao documento com foto",
+  "cpfPlaceholder": "000.000.000-00",
+  "subtotalLabel": "Subtotal",
+  "holdGuaranteedPrefix": "Reserva garantida por",
+  "holdExpiredLabel": "Tempo de reserva expirado",
+
+  "summaryTitle": "Revise sua viagem",
+  "couponQuestion": "Tem um cupom de desconto? (Ex.: ROTA10)",
+  "couponInputHint": "Digite seu cupom",
+  "applyButton": "Aplicar",
+  "quickCouponLabel": "Cupons disponíveis:",
+  "financialSummaryTitle": "Resumo financeiro",
+  "ticketsLineLabel": "Passagem ({count}x {unitPrice})",
+  "@ticketsLineLabel": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "unitPrice": { "type": "String" }
+    }
+  },
+  "convenienceFeeLabel": "Taxa de conveniência",
+  "discountLineLabel": "Desconto ({code})",
+  "@discountLineLabel": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "totalLabel": "Total",
+  "totalToPayLabel": "Total a pagar",
+  "acceptRulesLabel": "Li e concordo com a política de cancelamento e regras de embarque da transportadora.",
+  "acceptRulesError": "Confirme que leu as condições da viagem antes de continuar.",
+  "goToPaymentButton": "Ir para pagamento",
+
+  "pixPaymentTitle": "Pagamento via Pix",
+  "reservationNumberPrefix": "Reserva #",
+  "scanQrHeadline": "Pague escaneando o QR Code",
+  "scanQrBody": "Abra o aplicativo do seu banco e escaneie o código ou copie a chave abaixo para concluir o pagamento.",
+  "copyPixCodeButton": "Copiar código Pix",
+  "pixCodeCopiedButton": "Código Pix copiado!",
+  "pixExpiredAlert": "O tempo deste Pix expirou.",
+  "searchNewTripButton": "Buscar nova viagem",
+  "awaitingPaymentStatus": "Aguardando confirmação do pagamento",
+  "confirmPixInstantButton": "Já realizei o pagamento (Confirmar)",
+  "pixSecurityFooter": "Seu pagamento é processado em ambiente seguro.",
+
+  "confirmationHeadline": "Passagem confirmada!",
+  "confirmationSubtitle": "Está tudo certo! Sua viagem já está garantida.",
+  "routeLabel": "Trecho",
+  "dateTimeLabel": "Data e horário",
+  "passengerLabel": "Passageiro",
+  "seatLabel": "Poltrona",
+  "viewMyTicketButton": "Ver minha passagem",
+
+  "myTripsTitle": "Minhas viagens",
+  "myTripsSubtitle": "Acompanhe suas reservas em um só lugar.",
+  "tabUpcoming": "Próximas",
+  "tabCompleted": "Concluídas",
+  "tabCancelled": "Canceladas",
+  "noTripsInTabTitle": "Nenhuma viagem nesta aba",
+  "noTripsInTabSubtitle": "Quando você reservar uma passagem, ela aparecerá aqui com seu QR Code.",
+
+  "ticketTitle": "Minha passagem",
+  "ticketNotFound": "Passagem não encontrada.",
+  "viewMyTripsButton": "Ver minhas viagens",
+  "highBrightnessTooltip": "Aumentar brilho e contraste para leitura no embarque",
+  "ticketNumberLabel": "Bilhete Nº",
+  "dateLabel": "Data",
+  "boardingTimeLabel": "Embarque",
+  "vehicleAndStopLabel": "Veículo e Local",
+  "ticketCancelledTitle": "Bilhete cancelado",
+  "ticketCancelledDesc": "Este bilhete foi cancelado e não é válido para embarque.",
+  "presentQrInstruction": "Apresente este código no momento do embarque.",
+  "saveTicketButton": "Salvar bilhete",
+  "shareButton": "Compartilhar",
+  "requestCancellationButton": "Solicitar cancelamento",
+
+  "cancelTripTitle": "Cancelar viagem",
+  "cancellationConditionsTitle": "Condições de cancelamento",
+  "originalAmountLabel": "Valor original da passagem",
+  "retentionFeeLabel": "Taxa ou retenção aplicável",
+  "estimatedRefundLabel": "Valor estimado do reembolso",
+  "refundEtaNote": "Prazo estimado de processamento via Pix: até 1 dia útil após a confirmação.",
+  "cancellationReviewHint": "Confira as condições antes de confirmar o cancelamento. O bilhete será invalidado imediatamente.",
+  "keepMyTripButton": "Manter minha viagem",
+  "confirmCancellationButton": "Confirmar cancelamento",
+
+  "profileTitle": "Minha conta",
+  "signInTitle": "Acesse sua conta",
+  "signInSubtitle": "Entre para gerenciar seus dados pessoais, documentos e histórico de viagens.",
+  "quickAccessProfileButton": "Entrar com perfil de passageiro",
+  "changePhotoTitle": "Foto de perfil",
+  "takePhotoCamera": "Tirar foto agora (Câmera)",
+  "chooseFromGallery": "Escolher da Galeria",
+  "removePhoto": "Remover foto atual",
+  "personalDataMenu": "Dados pessoais",
+  "securityPasswordMenu": "Segurança e privacidade",
+  "appearanceMenu": "Aparência do aplicativo",
+  "themeSystem": "Seguir sistema",
+  "themeLight": "Tema claro",
+  "themeDark": "Tema escuro",
+  "termsMenu": "Termos de uso e privacidade",
+  "whatsappContactMenu": "Fale conosco (WhatsApp)",
+  "deleteAccountLgpd": "Solicitar exclusão de conta (LGPD)",
+  "appVersionLabel": "Versão {version} ({build})",
+  "@appVersionLabel": {
+    "placeholders": {
+      "version": { "type": "String" },
+      "build": { "type": "String" }
+    }
+  },
+
+  "helpTitle": "Como podemos ajudar?",
+  "helpSubtitle": "Estamos aqui para facilitar sua viagem.",
+  "helpSearchPlaceholder": "Pesquise uma dúvida...",
+  "faqSectionTitle": "Perguntas frequentes",
+  "needSupportTitle": "Precisa de atendimento?",
+  "needSupportDesc": "Nossa equipe de suporte atende todos os dias para tirar dúvidas sobre sua viagem.",
+  "talkWhatsappButton": "Falar pelo WhatsApp",
+
+  "genericErrorWidgetTitle": "Não foi possível exibir esta seção.",
+  "genericErrorWidgetAction": "Tente atualizar a tela."
+}
